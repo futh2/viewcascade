@@ -1,0 +1,12 @@
+{
+  "extensionName": {
+    "message": "ViewCascade — معاينة متجاوبة"
+  },
+  "extensionDescription": {
+    "message": "قارن الصفحة عبر مقاسات متعددة، والتقط المعاينات، واكتشف نقاط توقف CSS."
+  },
+  "actionTitle": {
+    "message": "فتح ViewCascade"
+  }
+}
+

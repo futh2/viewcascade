@@ -1,0 +1,8 @@
+output/
+release/
+tasks/
+design-qa.md
+node_modules/
+*.log
+.DS_Store
+Thumbs.db

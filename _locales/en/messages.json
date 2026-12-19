@@ -1,0 +1,12 @@
+{
+  "extensionName": {
+    "message": "ViewCascade — Responsive Preview"
+  },
+  "extensionDescription": {
+    "message": "Compare a page across responsive widths, capture previews, and discover CSS breakpoints."
+  },
+  "actionTitle": {
+    "message": "Open ViewCascade"
+  }
+}
+
